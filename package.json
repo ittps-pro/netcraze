@@ -1,7 +1,7 @@
 {
-  "name": "netcraze",
+  "name": "@ittps/netcraze",
   "version": "0.0.3",
-  "description": "TypeScript API client for Netcraze routers (SSH, CLI: show version, system save, components)",
+  "description": "TypeScript SDK for Netcraze/Keenetic routers: SSH CLI and RCI API",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -17,23 +17,36 @@
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage"
   },
-  "keywords": ["netcraze", "router", "ssh", "cli", "api-client", "keenetic"],
-  "author": "Vladislav Tupikin <vladislav.tupikin@icloud.com>",
+  "keywords": [
+    "ittps",
+    "netcraze",
+    "keenetic",
+    "router",
+    "ssh",
+    "rci",
+    "api-client"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MrRefactoring/netcraze.git"
+    "url": "https://github.com/ittps-pro/netcraze.git"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": ">=22"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
+    "@rci-tools/core": "^0.4.3",
     "ssh2": "^1.17.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
+    "@eslint/js": "^10.0.0",
     "@types/node": "^22.19.11",
     "@types/ssh2": "^1.15.5",
     "@vitest/coverage-v8": "^4.0.18",
