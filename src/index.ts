@@ -14,3 +14,13 @@ export {
   type ComponentsListResult,
   type ComponentsInstallResult,
 } from './schemas';
+
+export {
+  createRciClient,
+  type CreateRciClientOptions,
+  FetchTransport,
+  RciManager,
+  SessionManager,
+  type RciQuery,
+  type RciTask,
+} from './rci';
