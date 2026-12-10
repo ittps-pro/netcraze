@@ -17,7 +17,16 @@ export default defineConfig({
       formats: ['es'],
     },
     rollupOptions: {
-      external: ['ssh2', 'node:fs', 'node:crypto', 'node:net', 'node:stream', 'node:tls', 'node:path'],
+      external: [
+        '@rci-tools/core',
+        'ssh2',
+        'node:fs',
+        'node:crypto',
+        'node:net',
+        'node:stream',
+        'node:tls',
+        'node:path',
+      ],
       output: {
         entryFileNames: '[name].js',
         chunkFileNames: '[name].js',
